@@ -1,4 +1,6 @@
 Welcome to the Projet-Pedagogique-Info-Energie wiki!
+
+
 Le jeu se déroule en plusieurs partie, tout d’abord le joueur se retrouve sur l’interface d’accueil et il peut ensuite lancer un partie.
 De la il doit d’abord choisir son personnage, son pseudo (pour les score),et éventuellement le niveau de difficulté.
 Maintenant le jeux peut débutée. L’intro se lance :
