@@ -1,5 +1,12 @@
 Welcome to the Projet-Pedagogique-Info-Energie wiki!
 
+La sémantique du jeu est constituée : 
+- Du titre du jeu.
+- Des partenaires.
+- De l'introduction au jeu.
+- Du menu avec la possibilitée de jouer, et de modifier les paramètres.
+- Des niveaux représentant les pièces de la maison.
+- Un niveau final avec le boss final à vaincre.
 
 Le jeu se déroule en plusieurs partie, tout d’abord le joueur se retrouve sur l’interface d’accueil et il peut ensuite lancer un partie.
 De la il doit d’abord choisir son personnage, son pseudo (pour les score),et éventuellement le niveau de difficulté.
