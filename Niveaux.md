@@ -1,17 +1,17 @@
-### Chambres
-# enfants
+# Chambres
+### enfants
 - les rideaux
 - ordinateur
 - lampe de bureau
 
-# parents
+### parents
 
-### Salon
+# Salon
 
-### Cuisine
+# Cuisine
 
-### Salle de bain
+# Salle de bain
 
-### Garage
+# Garage
 
-### Jardin
+# Jardin
