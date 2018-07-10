@@ -1,7 +1,10 @@
 ### Chambres
-## enfants
+# enfants
+- les rideaux
+- ordinateur
+- lampe de bureau
 
-## parents
+# parents
 
 ### Salon
 
