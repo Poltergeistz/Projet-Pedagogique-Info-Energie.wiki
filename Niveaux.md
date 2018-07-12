@@ -8,9 +8,11 @@
 
 # Salon
 - la télé
+- 
 
 # Cuisine
 - le robinet
+- 
 
 # Salle de bain
 - le robinet
