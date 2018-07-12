@@ -8,7 +8,7 @@ _- Vous utilisez moins d’énergie pour chauffer cette eau._
 **2) Equiper vos robinets d’aérateurs pour faires des économies d'eau**
 Peut vous permettre de réaliser jusqu'à 25%(1) d'économies sur le chauffage de votre eau chaude sanitaire.
 
-**3) Fermez soigneusement les robinets
+**3) Fermez soigneusement les robinets**
 Un robinet qui goutte pendant une journée consomme jusqu’à 100 litres d’eau… Une chasse d’eau qui fuit consomme jusqu’à 146 m3 d’eau par an…
 
 # Electricité :
